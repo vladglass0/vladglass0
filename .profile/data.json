@@ -1,5 +1,5 @@
 {
- "key": "fb59cb1d",
+ "key": "12019bbb",
  "stars": 0,
  "contributions": 139,
  "repos": 39,
@@ -123,16 +123,20 @@
    {
     "c": 0,
     "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 5
  },
  "pins": [],
